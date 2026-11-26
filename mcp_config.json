@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "camera": {
+      "command": "/bin/zsh",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/start_camera_director_mcp.sh"
+      ],
+      "env": {
+        "CAMERA_DIRECTOR_PLUGIN_ROOT": "${PLUGIN_ROOT}",
+        "CAMERA_DIRECTOR_PLUGIN_DATA": "${PLUGIN_DATA}",
+        "FLOWBOARD_API_BASE": "http://127.0.0.1:8434",
+        "NO_PROXY": "localhost,127.0.0.1,::1"
+      }
+    }
+  }
+}

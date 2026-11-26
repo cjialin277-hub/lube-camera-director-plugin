@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "lube-camera-director",
+  "displayName": "Lube 137 电影运镜导演插件 (Camera Director)",
+  "version": "1.0.0",
+  "description": "每次 AI 视频生产自动生效的 137 电影运镜导演与防穿模门禁插件：内置 137 套实测电影运镜库离线索引、戏剧节拍自动配镜、Omni / Veo 零器材词纯 ASCII 防穿模编译器、Seedance 2.5 完整 6 段词输出与 6-8 帧密抽验收标准。",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/cjialin277-hub/lube-camera-director-plugin",
+  "repository": "https://github.com/cjialin277-hub/lube-camera-director-plugin",
+  "author": {
+    "name": "Lube",
+    "url": "https://github.com/cjialin277-hub"
+  },
+  "suggestedPrompts": [
+    "给我的短剧分镜自动分配 137 套电影运镜，校验静止占比与高低机位落差",
+    "检查这段视频提示词有没有器材雷词、雕像词或穿模风险并自动净化重写",
+    "在 137 电影运镜库里按门类挑 3 套高张力对峙镜头并编译成 Omni/Veo 安全词"
+  ]
+}
